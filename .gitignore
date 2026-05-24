@@ -1,0 +1,10 @@
+[Bb]uild/
+.vscode/
+.idea/
+*.o
+*.obj
+*.mtl
+*.png
+*.jpg
+*.exe
+*.out
